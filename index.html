@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cavi — Limo mit gutem Gewissen</title>
+  <meta name="description" content="cavi ist Limonade mit gutem Gewissen: wenig Zucker, 6 g pflanzliche Ballaststoffe pro Dose, voller Geschmack. Kein Kompromiss, kein Chichi, kein Zurück.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23FFB71A'/%3E%3Ccircle cx='32' cy='32' r='30' fill='none' stroke='%23005570' stroke-width='4'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='34' fill='%23005570'%3Ec%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/baloo-2-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inconsolata-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="cavi.css">
+</head>
+<body>
+
+<!-- ══════════════ HEADER ══════════════ -->
+<header class="site-header">
+  <div class="header-row-1">
+    <a class="insta-link" href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="cavi auf Instagram">
+      <svg viewBox="0 0 44 44" aria-hidden="true">
+        <circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <rect x="13" y="13" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        <circle cx="22" cy="22" r="4.2" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        <circle cx="27.4" cy="16.6" r="1.6" fill="currentColor"/>
+      </svg>
+    </a>
+    <a class="logo" href="#top">cavi</a>
+    <div class="header-right">
+      <a class="btn btn-pill btn-swap" href="#wo-erhaeltlich" data-text="WO ERHÄLTLICH">WO ERHÄLTLICH</a>
+      <button class="burger" aria-label="Menü öffnen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="header-row-2" aria-label="Hauptnavigation">
+    <a href="#produkte">PRODUKTE</a><span class="dot">·</span>
+    <a href="#geschichte">UNSERE GESCHICHTE</a><span class="dot">·</span>
+    <a href="#faq">FAQ</a><span class="dot">·</span>
+    <a href="#kontakt">KONTAKT</a><span class="dot">·</span>
+    <a href="#wo-erhaeltlich">STORE</a>
+  </nav>
+</header>
+
+<!-- Mobile-Menü -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav>
+    <a href="#produkte">PRODUKTE</a>
+    <a href="#geschichte">UNSERE GESCHICHTE</a>
+    <a href="#faq">FAQ</a>
+    <a href="#kontakt">KONTAKT</a>
+    <a href="#wo-erhaeltlich">STORE</a>
+    <a class="mm-cta" href="#wo-erhaeltlich">WO ERHÄLTLICH →</a>
+  </nav>
+</div>
+
+<main id="top">
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero">
+    <div class="swiper hero-swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide hero-slide" data-flavor="Zitrone–Ingwer" style="--flavor:#FFB71A">
+          <h1 class="hero-bigtext" data-split>LIMO MIT GUTEM GEWISSEN</h1>
+          <div class="hero-can-wrap">
+            <div class="can-holder" data-can data-color="#FFB71A" data-name="ZITRONE–INGWER"></div>
+            <div class="can-shadow"></div>
+          </div>
+        </div>
+        <div class="swiper-slide hero-slide" data-flavor="Orange–Kurkuma" style="--flavor:#F58F3A">
+          <h1 class="hero-bigtext" data-split>LIMO MIT GUTEM GEWISSEN</h1>
+          <div class="hero-can-wrap">
+            <div class="can-holder" data-can data-color="#F58F3A" data-name="ORANGE–KURKUMA"></div>
+            <div class="can-shadow"></div>
+          </div>
+        </div>
+        <div class="swiper-slide hero-slide" data-flavor="Himbeere–Rhabarber" style="--flavor:#FA7598">
+          <h1 class="hero-bigtext" data-split>LIMO MIT GUTEM GEWISSEN</h1>
+          <div class="hero-can-wrap">
+            <div class="can-holder" data-can data-color="#FA7598" data-name="HIMBEERE–RHABARBER"></div>
+            <div class="can-shadow"></div>
+          </div>
+        </div>
+        <div class="swiper-slide hero-slide" data-flavor="Holunder–Limette" style="--flavor:#97D8E8">
+          <h1 class="hero-bigtext" data-split>LIMO MIT GUTEM GEWISSEN</h1>
+          <div class="hero-can-wrap">
+            <div class="can-holder" data-can data-color="#97D8E8" data-name="HOLUNDER–LIMETTE"></div>
+            <div class="can-shadow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Handgezeichnete Tropfen/Spritzer -->
+    <svg class="deco drop drop-1" viewBox="0 0 40 52" aria-hidden="true">
+      <path d="M20 4 C20 4 6 25 6 35 a14 14 0 0 0 28 0 C34 25 20 4 20 4 Z" fill="none" stroke="#005570" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M12.5 35 a7.5 8.5 0 0 0 4.5 7.5" fill="none" stroke="#005570" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>
+    <svg class="deco drop drop-2" viewBox="0 0 40 52" aria-hidden="true">
+      <path d="M20 4 C20 4 6 25 6 35 a14 14 0 0 0 28 0 C34 25 20 4 20 4 Z" fill="none" stroke="#005570" stroke-width="3" stroke-linejoin="round"/>
+    </svg>
+    <svg class="deco splash splash-1" viewBox="0 0 56 56" aria-hidden="true">
+      <g fill="none" stroke="#005570" stroke-width="3.2" stroke-linecap="round">
+        <path d="M28 8 L28 18"/><path d="M28 38 L28 48"/><path d="M8 28 L18 28"/>
+        <path d="M38 28 L48 28"/><path d="M14 14 L21 21"/><path d="M42 42 L35 35"/>
+      </g>
+    </svg>
+
+    <button class="tap-btn" aria-label="Nächste Sorte anzeigen">
+      <span class="tap-inner">TAP</span>
+    </button>
+
+    <div class="flavor-indicator mono">
+      SORTE: <span class="flavor-name" id="flavorName">Zitrone–Ingwer</span>
+    </div>
+
+    <svg class="torn-edge torn-edge-hero" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,60 L0,30 L36,36 L74,18 L118,32 L166,15 L224,38 L281,21 L332,34 L388,16 L451,40 L512,24 L568,35 L621,18 L688,42 L749,25 L806,37 L863,17 L926,36 L989,23 L1046,41 L1103,19 L1163,34 L1224,25 L1287,39 L1348,20 L1402,33 L1440,26 L1440,60 Z" fill="#F6EED9"/>
+    </svg>
+  </section>
+
+  <!-- ══════════════ LIMONADE MIT EINEM SCHUSS ══════════════ -->
+  <section class="section squeeze" id="launch">
+    <p class="eyebrow mono" data-split>DIE LAUNCH-SORTE</p>
+    <h2 class="heading-style-bigtext" data-split>LIMONADE</h2>
+    <p class="heading-style-h3" data-split>— MIT EINEM SCHUSS —</p>
+    <h2 class="heading-style-bigtext" data-split>ZITRONE &amp; INGWER</h2>
+
+    <p class="squeeze-copy">Das ist es, was gutes Gewissen schmeckt, wenn es richtig gemacht ist. Kein Kompromiss, kein Chichi, kein Zurück.</p>
+
+    <div class="squeeze-media">
+      <!-- Rubber-Stamp-Badge -->
+      <div class="stamp-wrap">
+        <svg class="stamp" viewBox="0 0 220 220" aria-hidden="false" role="img" aria-label="6 Gramm Ballaststoffe pro Dose">
+          <defs>
+            <path id="stampArcTop" d="M 110,110 m -76,0 a 76,76 0 1,1 152,0"/>
+            <path id="stampArcBottom" d="M 110,110 m -76,0 a 76,76 0 1,0 152,0"/>
+          </defs>
+          <circle cx="110" cy="110" r="104" fill="#FFFFFF" stroke="#005570" stroke-width="5"/>
+          <circle cx="110" cy="110" r="92" fill="none" stroke="#005570" stroke-width="2" stroke-dasharray="3 6"/>
+          <text class="stamp-arc"><textPath href="#stampArcTop" startOffset="50%" text-anchor="middle">GRAMM BALLASTSTOFFE</textPath></text>
+          <text class="stamp-arc"><textPath href="#stampArcBottom" startOffset="50%" text-anchor="middle">· PRO DOSE ·</textPath></text>
+          <text class="stamp-six" x="110" y="112" text-anchor="middle" dominant-baseline="central">6</text>
+        </svg>
+      </div>
+
+      <!-- Stilisiertes Squeeze-Bild: Zitrone & Ingwer über drei Dosen -->
+      <div class="squeeze-illu-frame">
+        <svg class="squeeze-illu" viewBox="0 0 560 400" aria-hidden="true">
+          <!-- Zitronenhälfte -->
+          <g transform="translate(180,52) rotate(-24)">
+            <path d="M0,0 a58,58 0 0 1 116,0 Z" fill="#FFB71A" stroke="#005570" stroke-width="4"/>
+            <path d="M10,-4 a48,48 0 0 1 96,0 Z" fill="#FFF3CE" stroke="none"/>
+            <g stroke="#FFB71A" stroke-width="3">
+              <path d="M58,-8 L58,-46"/><path d="M58,-8 L28,-34"/><path d="M58,-8 L88,-34"/>
+              <path d="M58,-8 L18,-14"/><path d="M58,-8 L98,-14"/>
+            </g>
+          </g>
+          <!-- Ingwerknolle -->
+          <g transform="translate(360,60) rotate(14)">
+            <path d="M0,26 C-10,8 6,-8 22,-2 C26,-20 52,-22 58,-6 C78,-14 92,4 82,20 C94,30 84,50 66,46 C62,62 34,64 28,48 C10,54 -6,42 0,26 Z" fill="#E9C87B" stroke="#005570" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M26,14 C34,8 48,8 58,16" fill="none" stroke="#005570" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+          <!-- Tropfen -->
+          <g fill="none" stroke="#005570" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M262 120 C262 120 254 132 254 138 a8 8 0 0 0 16 0 C270 132 262 120 262 120 Z"/>
+            <path d="M300 148 C300 148 292 160 292 166 a8 8 0 0 0 16 0 C308 160 300 148 300 148 Z"/>
+            <path d="M238 162 L238 176"/><path d="M328 118 L328 132"/>
+          </g>
+          <!-- Drei Dosen -->
+          <g class="illu-cans" data-illu-cans transform="translate(0,0)"></g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ PRODUKTRASTER ══════════════ -->
+  <section class="section products" id="produkte">
+    <div class="products-head">
+      <h2 class="heading-style-bigtext" data-split>UNSERE SORTEN</h2>
+      <div class="tabs mono" role="tablist" aria-label="Produktlinien">
+        <button class="tab is-active" role="tab" aria-selected="true" data-tab="klassiker">KLASSIKER</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="zuckerfrei">ZUCKERFREI</button>
+      </div>
+    </div>
+
+    <div class="product-panel is-active" data-panel="klassiker">
+      <div class="swiper product-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><div class="product-card" style="--flavor:#FFB71A" data-card
+            data-color="#FFB71A" data-name="ZITRONE–INGWER" data-label="BIO"
+            data-facts="330 ml|6 g Ballaststoffe|≤ 5 g Zucker|&lt; 40 kcal|vegan|ohne Koffein"></div></div>
+          <div class="swiper-slide"><div class="product-card" style="--flavor:#FA7598" data-card
+            data-color="#FA7598" data-name="HIMBEERE–RHABARBER" data-label="BIO"
+            data-facts="330 ml|6 g Ballaststoffe|≤ 5 g Zucker|&lt; 40 kcal|vegan|ohne Koffein"></div></div>
+          <div class="swiper-slide"><div class="product-card" style="--flavor:#F58F3A" data-card
+            data-color="#F58F3A" data-name="ORANGE–KURKUMA" data-label="VEGAN"
+            data-facts="330 ml|6 g Ballaststoffe|≤ 5 g Zucker|&lt; 40 kcal|vegan|ohne Koffein"></div></div>
+          <div class="swiper-slide"><div class="product-card" style="--flavor:#97D8E8" data-card
+            data-color="#97D8E8" data-name="HOLUNDER–LIMETTE" data-label="VEGAN"
+            data-facts="330 ml|6 g Ballaststoffe|≤ 5 g Zucker|&lt; 40 kcal|vegan|ohne Koffein"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-panel" data-panel="zuckerfrei">
+      <div class="swiper product-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><div class="product-card" style="--flavor:#FA9DB1" data-card
+            data-color="#FA9DB1" data-name="ZITRONE–INGWER ZERO" data-label="VEGAN"
+            data-facts="330 ml|6 g Ballaststoffe|0 g Zucker|&lt; 10 kcal|vegan|ohne Koffein"></div></div>
+          <div class="swiper-slide"><div class="product-card card-navy" style="--flavor:#005570" data-card
+            data-color="#005570" data-name="HIMBEERE–RHABARBER ZERO" data-label="VEGAN"
+            data-facts="330 ml|6 g Ballaststoffe|0 g Zucker|&lt; 10 kcal|vegan|ohne Koffein"></div></div>
+        </div>
+      </div>
+      <p class="panel-note mono">Die Zero-Linie ist in Arbeit. Gleicher Geschmack, null Zucker — wir melden uns, wenn sie so weit ist.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════ UNSERE GESCHICHTE ══════════════ -->
+  <section class="section story" id="geschichte">
+    <p class="eyebrow mono" data-split>UNSERE GESCHICHTE</p>
+    <h2 class="heading-style-bigtext" data-split>ZWEI BLICKWINKEL. EIN ZIEL.</h2>
+    <div class="story-copy">
+      <p>Cavi steht für Caroline und Vincenz. Sie ist Ärztin, er ist Psychotherapeut — zwei Blickwinkel auf dasselbe Ziel: dass es dem Körper und dem Kopf gut geht, auch beim Naschen.</p>
+      <p>Handelsübliche Limo war uns zu süß. Die „gesunde“ Alternative hat geschmeckt wie Verzicht. Also haben wir selbst gemacht, was wir vermisst haben: echte Limonade, wenig Zucker, 6 g pflanzliche Ballaststoffe pro Dose. Ohne erhobenen Zeigefinger. Aber mit gutem Gewissen.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════ WO ERHÄLTLICH ══════════════ -->
+  <section class="section stores" id="wo-erhaeltlich">
+    <p class="eyebrow mono" data-split>WO ERHÄLTLICH</p>
+    <h2 class="heading-style-bigtext" data-split>BALD IN DEINEM REGAL</h2>
+    <p class="stores-copy">Wir starten in Wien — im Herbst 2026, zuerst in ausgewählten Geschäften und online. Wer zuerst kosten will, schreibt uns.</p>
+    <div class="store-chips mono">
+      <span class="chip">WIEN · 1070</span>
+      <span class="chip">WIEN · 1010</span>
+      <span class="chip">ONLINE-SHOP</span>
+      <span class="chip chip-soon">DEIN LADEN? MELDE DICH →</span>
+    </div>
+    <a class="btn btn-pill btn-navy btn-swap" href="mailto:hallo@cavi-limo.at" data-text="SCHREIB UNS">SCHREIB UNS</a>
+  </section>
+
+  <!-- ══════════════ FAQ ══════════════ -->
+  <section class="section faq" id="faq">
+    <p class="eyebrow mono" data-split>FAQ</p>
+    <h2 class="heading-style-bigtext" data-split>KURZ &amp; EHRLICH</h2>
+    <div class="faq-list">
+      <details>
+        <summary><span>Wie viel Zucker ist in einer Dose?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+        <p>Höchstens 5 Gramm pro 330-ml-Dose — und keine Süßstoff-Tricks, um das zu erkaufen. Limonade darf nach etwas schmecken, ohne ein Dessert zu sein.</p>
+      </details>
+      <details>
+        <summary><span>Was heißt „6 g Ballaststoffe pro Dose“?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+        <p>Genau das: 6 Gramm pflanzliche Ballaststoffe pro 330-ml-Dose. Nicht mehr, nicht weniger. Wir halten uns bei Versprechen zurück — und bei Fakten nicht.</p>
+      </details>
+      <details>
+        <summary><span>Ist cavi vegan?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+        <p>Ja. Vegan, kohlensäurehaltig, ohne Koffein und unter 40 kcal pro Dose.</p>
+      </details>
+      <details>
+        <summary><span>Wo bekomme ich cavi?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+        <p>Ab Herbst 2026 in Wien und online. Bis dahin: <a href="#wo-erhaeltlich">hier eintragen</a>, dann erfährst du es zuerst.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="site-footer" id="kontakt">
+  <svg class="torn-edge torn-edge-footer" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,60 L0,30 L36,36 L74,18 L118,32 L166,15 L224,38 L281,21 L332,34 L388,16 L451,40 L512,24 L568,35 L621,18 L688,42 L749,25 L806,37 L863,17 L926,36 L989,23 L1046,41 L1103,19 L1163,34 L1224,25 L1287,39 L1348,20 L1402,33 L1440,26 L1440,60 Z" fill="#F6EED9"/>
+  </svg>
+  <div class="footer-inner">
+    <a class="logo footer-logo" href="#top">cavi</a>
+    <p class="footer-tagline mono">LIMO MIT GUTEM GEWISSEN</p>
+    <div class="footer-links mono">
+      <a href="mailto:hallo@cavi-limo.at">hallo@cavi-limo.at</a>
+      <span class="dot">·</span>
+      <span>Wien, Österreich</span>
+      <span class="dot">·</span>
+      <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <p class="footer-copy mono">© 2026 cavi</p>
+  </div>
+</footer>
+
+<!-- Canvas-Grain über allem -->
+<canvas id="grain" aria-hidden="true"></canvas>
+
+<script src="vendor/swiper-bundle.min.js"></script>
+<script src="cavi.js"></script>
+</body>
+</html>
